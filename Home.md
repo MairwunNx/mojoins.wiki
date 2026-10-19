@@ -1,0 +1,1 @@
+Welcome to the Mo’Joins wiki.
