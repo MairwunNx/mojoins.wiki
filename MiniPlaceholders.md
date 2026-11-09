@@ -1,4 +1,4 @@
-[MiniPlaceholders](https://modrinth.com/plugin/miniplaceholders) works both ways with Mo’Joins. Install it and restart the server; the log says “MiniPlaceholders found”.
+[MiniPlaceholders](https://modrinth.com/plugin/miniplaceholders) works both ways with Mo’Joins. Install it and restart the server. The log says “MiniPlaceholders found”.
 
 ## Its tags in your messages
 

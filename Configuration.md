@@ -1,4 +1,4 @@
-`plugins/MoJoins/config.yml` holds the settings; the texts live in [language files](Messages). Every key has a default, so you can delete the ones you don’t change, and a config from an older version keeps loading. `/mojoins reload` applies changes without a restart.
+`plugins/MoJoins/config.yml` holds the settings, and the texts live in [language files](Messages). Every key has a default, so you can delete the ones you don’t change, and a config from an older version keeps loading. `/mojoins reload` applies changes without a restart.
 
 A broken `config.yml` doesn’t stop the plugin: it logs the error, runs on the defaults, and `/mojoins reload` says “reloaded with errors”.
 
@@ -6,7 +6,7 @@ A broken `config.yml` doesn’t stop the plugin: it logs the error, runs on the 
 
 | Key | Default | What it does |
 |---|---|---|
-| `enabled` | `true` | `false` turns the plugin off; the vanilla join and quit lines come back |
+| `enabled` | `true` | `false` turns the plugin off, and the vanilla join and quit lines come back |
 | `debug` | `false` | `true` logs how each player’s language was picked |
 | `metrics` | `true` | `false` turns bStats off for Mo’Joins |
 
@@ -33,7 +33,7 @@ countries:
 | Key | Default | What it does |
 |---|---|---|
 | `enabled` | `true` | `false` downloads nothing and skips the `ip` source |
-| `url` | DB-IP’s monthly file | A MaxMind-format country database, plain or gzipped; `{year}` and `{month}` fill in the current month |
+| `url` | DB-IP’s monthly file | A MaxMind-format country database, plain or gzipped. `{year}` and `{month}` fill in the current month |
 | `refresh_days` | `30` | Downloads a new file once the one on disk is this old |
 
 When this month’s file isn’t out yet, the plugin tries last month’s.
@@ -63,7 +63,7 @@ Only the player who joined hears it. `key` takes any sound id.
 particles: { enabled: true, type: "minecraft:happy_villager", radius: 1.5, points: 12 }
 ```
 
-A ring of `points` particles (4 to 64) at `radius` blocks around the player who joined. Particles that need extra data, like `dust`, don’t fit; the log says so.
+A ring of `points` particles (4 to 64) at `radius` blocks around the player who joined. Particles that need extra data, like `dust`, don’t fit, and the log says so.
 
 ## Firework: `firework`
 
@@ -85,10 +85,10 @@ Color names: white, black, red, green, blue, yellow, aqua, fuchsia, orange, lime
 effects: [ { name: resistance, duration: 10, amplifier: 1 } ]
 ```
 
-Every join gives these effects. `duration` is in seconds; `amplifier` 0 is level I. The list is empty by default.
+Every join gives these effects. `duration` is in seconds, and `amplifier` 0 is level I. The list is empty by default.
 
 ## Bad values
 
-A bad sound, particle, or effect id logs a warning and drops out; the rest of the config still works.
+A bad sound, particle, or effect id logs a warning and drops out. The rest of the config still works.
 
 **Next:** [PlaceholderAPI](PlaceholderAPI)

@@ -2,14 +2,14 @@
 
 | Command | Who can use it | What it does |
 |---|---|---|
-| `/mojoins language` | Every player | Lists the languages by their own names; click one to switch |
+| `/mojoins language` | Every player | Lists the languages by their own names: click one to switch |
 | `/mojoins language <code>` | Every player | Picks a language, like `ru` or `pt_BR` |
 | `/mojoins language auto` | Every player | Hands the choice back to the plugin |
 | `/mojoins silent` | `mojoins.silent` | Turns silent mode on or off for you |
 | `/mojoins reload` | `mojoins.admin` | Reloads `config.yml` and the language files |
 | `/mojoins locale [player]` | `mojoins.admin` | Shows a player’s language, country, and game language |
 
-`/mojoins locale` without a name shows your own. In the console, `reload` and `locale <player>` work; `language` and `silent` need a player.
+`/mojoins locale` without a name shows your own. In the console, `reload` and `locale <player>` work, while `language` and `silent` need a player.
 
 ## Permissions
 

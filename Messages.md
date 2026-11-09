@@ -42,6 +42,6 @@ A multi-line message uses YAML’s `|-`, as `first_join` does in the bundled fil
 - A key missing from a file comes from the bundled text of that language, then from `locales.default`, then from English.
 - An empty string turns a message off for that language.
 - A player’s name goes in as plain text, so a name can’t inject tags.
-- The console gets join and quit lines in `locales.default` only when `broadcast.vanilla_log` is off; otherwise it gets the vanilla “joined the game” line.
+- The console gets join and quit lines in `locales.default` only when `broadcast.vanilla_log` is off. Otherwise it gets the vanilla “joined the game” line.
 
 **Next:** [Configuration](Configuration)

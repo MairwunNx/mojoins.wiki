@@ -1,4 +1,4 @@
-With [Plan](https://modrinth.com/plugin/plan) installed, Mo’Joins adds its section to Plan’s pages. Install Plan and restart the server; the log says “Plan found”.
+With [Plan](https://modrinth.com/plugin/plan) installed, Mo’Joins adds its section to Plan’s pages. Install Plan and restart the server. The log says “Plan found”.
 
 ## What Plan shows
 

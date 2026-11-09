@@ -19,7 +19,7 @@ For everyone: `broadcast.quit: false` in `config.yml`. For one language: `quit: 
 
 ## I deleted `lang/de.yml`, and it came back
 
-Mo’Joins writes the bundled language files again when they’re missing. To keep German players on English, remove `de` from `locales.countries`; players can still pick German with `/mojoins language`.
+Mo’Joins writes the bundled language files again when they’re missing. To keep German players on English, remove `de` from `locales.countries`. Players can still pick German with `/mojoins language`.
 
 ## My log reader stopped seeing joins
 

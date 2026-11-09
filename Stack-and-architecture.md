@@ -14,7 +14,7 @@
 | `Settings.kt` | `config.yml` through kaml, not strict: every field has a default |
 | `Languages.kt` | Message keys, the texts, their native names, and `LocaleResolver`, which picks a language |
 | `LanguageChoice.kt` | The language a player chose, kept in their persistent data |
-| `GeoIp.kt` | Downloads the country database and looks up countries; lookups never touch the network |
+| `GeoIp.kt` | Downloads the country database and looks up countries. Lookups never touch the network |
 | `JoinListener.kt` | Country lookup at login, then the join, first-join, and quit lines, rendered per reader |
 | `JoinEffects.kt` | Sounds, the particle ring, the firework, potion effects |
 | `MoJoinsCommand.kt` | `/mojoins` and its subcommands |
@@ -25,7 +25,7 @@
 
 ## Rules that keep it working
 
-- Game ids stay strings in `Settings`; `JoinEffects` resolves them once per load, and a bad one logs a warning instead of failing the config.
+- Game ids stay strings in `Settings`, and `JoinEffects` resolves them once per load, and a bad one logs a warning instead of failing the config.
 - A new message gets a `Message` entry and a line in every bundled language.
 - A new config key gets a default in `Settings` and the same one in `src/main/resources/config.yml`.
 - Player-provided text renders with `Placeholder.unparsed`, so a name can’t inject tags.

@@ -15,7 +15,7 @@ You need JDK 25. If it’s missing, Gradle downloads it through the foojay resol
 
 3. Take the jar from `build/libs/mojoins-dev.jar`.
 
-The jar is shaded: Kotlin, kaml, and the MaxMind reader sit inside it, relocated under `ru.mairwunnx.mojoins.libs`, so they can’t clash with other plugins. Local builds carry the version `dev`; CI builds `dev-<commit>`, and only the release workflow sets a real one.
+The jar is shaded: Kotlin, kaml, and the MaxMind reader sit inside it, relocated under `ru.mairwunnx.mojoins.libs`, so they can’t clash with other plugins. Local builds carry the version `dev`, CI builds `dev-<commit>`, and only the release workflow sets a real one.
 
 ## Tests
 
