@@ -8,6 +8,7 @@ A broken `config.yml` doesn’t stop the plugin: it logs the error, runs on the 
 |---|---|---|
 | `enabled` | `true` | `false` turns the plugin off; the vanilla join and quit lines come back |
 | `debug` | `false` | `true` logs how each player’s language was picked |
+| `metrics` | `true` | `false` turns bStats off for Mo’Joins |
 
 ## Languages: `locales`
 
